@@ -1,0 +1,72 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+.mcq-table th {
+    text-align: center;
+    vertical-align: middle;
+}
+
+.mcq-table td {
+    vertical-align: middle;
+}
+
+.mcq-table textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.mcq-table input, .mcq-table select {
+    height: 42px;
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(0, 0, 0, 0.075);
+}
+/* Scrollable textarea for topic input */
+.topic-textarea {
+    resize: vertical; /* Allow vertical resize only */
+    min-height: 80px; /* Minimum height */
+    max-height: 200px; /* Maximum height before scrollbar appears */
+    overflow-y: auto; /* Show vertical scrollbar when needed */
+}
+
+    /* Optional: Style the scrollbar for better appearance */
+    .topic-textarea::-webkit-scrollbar {
+        width: 8px;
+    }
+
+    .topic-textarea::-webkit-scrollbar-track {
+        background: #f1f1f1;
+        border-radius: 4px;
+    }
+
+    .topic-textarea::-webkit-scrollbar-thumb {
+        background: #c1c1c1;
+        border-radius: 4px;
+    }
+
+.topic-textarea::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+}
+:disabled {
+    cursor: not-allowed !important;
+}
